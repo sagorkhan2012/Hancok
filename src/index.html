@@ -1,0 +1,336 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hancok</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600&family=Oswald:wght@200..700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+    <link href="./output.css" rel="stylesheet" />
+  </head>
+  <body class="bg-primary-bg">
+    <header class="mt-6.5 absolute w-full">
+      <nav>
+        <div class="container flex items-center justify-between">
+          <div class="flex gap-15 items-center">
+            <a href="#">
+              <img src="../images/logo.png" alt="logo" />
+            </a>
+            <ul class="flex flex-row gap-[30.01px]">
+              <li class="list-item">
+                <a href="#">Home</a>
+              </li>
+              <li class="list-item">
+                <a href="#">About us</a>
+              </li>
+              <li class="list-item">
+                <a href="#">Tournament</a>
+              </li>
+              <li class="list-item">
+                <a href="#">Store</a>
+              </li>
+              <li class="list-item">
+                <a href="#">Team</a>
+              </li>
+              <li class="list-item">
+                <a href="#">FAQ</a>
+              </li>
+              <li class="list-item">
+                <a href="#">Contact Us</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="flex items-center">
+            <button class="mr-[25.78px]">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 20 20"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M13.5739 6.13027C12.989 2.52874 11.6094 0 10.0039 0C8.39845 0 7.01888 2.52874 6.43397 6.13027H13.5739ZM6.13143 10.002C6.13143 10.8974 6.17984 11.7564 6.26455 12.5832H13.7393C13.824 11.7564 13.8724 10.8974 13.8724 10.002C13.8724 9.10668 13.824 8.24763 13.7393 7.42085H6.26455C6.17984 8.24763 6.13143 9.10668 6.13143 10.002ZM19.2293 6.13027C18.0756 3.39181 15.74 1.27445 12.8558 0.419439C13.8401 1.78262 14.5178 3.83545 14.8728 6.13027H19.2293ZM7.14796 0.419439C4.2678 1.27445 1.92817 3.39181 0.778531 6.13027H5.13508C5.48602 3.83545 6.1637 1.78262 7.14796 0.419439ZM19.6609 7.42085H15.0341C15.1188 8.2678 15.1672 9.13491 15.1672 10.002C15.1672 10.8691 15.1188 11.7362 15.0341 12.5832H19.6569C19.8788 11.7564 20.0038 10.8974 20.0038 10.002C20.0038 9.10668 19.8788 8.24763 19.6609 7.42085ZM4.84061 10.002C4.84061 9.13491 4.88901 8.2678 4.97372 7.42085H0.34691C0.129083 8.24763 0 9.10668 0 10.002C0 10.8974 0.129083 11.7564 0.34691 12.5832H4.96969C4.88901 11.7362 4.84061 10.8691 4.84061 10.002ZM6.43397 13.8738C7.01888 17.4753 8.39845 20.004 10.0039 20.004C11.6094 20.004 12.989 17.4753 13.5739 13.8738H6.43397ZM12.8599 19.5846C15.74 18.7296 18.0797 16.6122 19.2333 13.8738H14.8768C14.5218 16.1686 13.8441 18.2214 12.8599 19.5846ZM0.778531 13.8738C1.93221 16.6122 4.2678 18.7296 7.152 19.5846C6.16774 18.2214 5.49005 16.1686 5.13508 13.8738H0.778531Z"
+                  fill="white"
+                />
+              </svg>
+            </button>
+            <button class="flex items-center gap-[7.17px] mr-[26.82px]">
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <g clip-path="url(#clip0_9_8)">
+                  <path
+                    d="M13.5924 7.46485L8.9978 12.0586C8.58757 12.4688 7.8765 12.1816 7.8765 11.5938V8.96875H4.15704C3.7933 8.96875 3.50067 8.67617 3.50067 8.3125V5.6875C3.50067 5.32383 3.7933 5.03125 4.15704 5.03125H7.8765V2.40625C7.8765 1.8211 8.58484 1.53125 8.9978 1.94141L13.5924 6.53516C13.8468 6.79219 13.8468 7.20781 13.5924 7.46485ZM5.251 11.9219V10.8281C5.251 10.6477 5.10331 10.5 4.92281 10.5H2.6255C2.14142 10.5 1.75033 10.109 1.75033 9.625V4.375C1.75033 3.89102 2.14142 3.5 2.6255 3.5H4.92281C5.10331 3.5 5.251 3.35235 5.251 3.17188V2.07813C5.251 1.89766 5.10331 1.75 4.92281 1.75H2.6255C1.176 1.75 0 2.92578 0 4.375V9.625C0 11.0742 1.176 12.25 2.6255 12.25H4.92281C5.10331 12.25 5.251 12.1023 5.251 11.9219Z"
+                    fill="white"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_9_8">
+                    <rect width="14.0027" height="14" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+
+              <span class="font-oswald font-normal text-base text-white"
+                >Sign In</span
+              >
+            </button>
+            <button>
+              <svg
+                width="25"
+                height="25"
+                viewBox="0 0 25 25"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <g clip-path="url(#clip0_11_24)">
+                  <path
+                    d="M21.5554 19.4079L17.2703 15.1236C17.0769 14.9303 16.8147 14.8228 16.5396 14.8228H15.8391C17.0253 13.3059 17.7302 11.398 17.7302 9.32243C17.7302 4.38496 13.7287 0.384277 8.79032 0.384277C3.85191 0.384277 -0.149536 4.38496 -0.149536 9.32243C-0.149536 14.2599 3.85191 18.2606 8.79032 18.2606C10.8663 18.2606 12.7746 17.5558 14.2918 16.3698V17.0703C14.2918 17.3453 14.3992 17.6074 14.5926 17.8008L18.8777 22.0851C19.2818 22.489 19.9351 22.489 20.3348 22.0851L21.5511 20.869C21.9551 20.465 21.9551 19.8119 21.5554 19.4079ZM8.79032 14.8228C5.75163 14.8228 3.28887 12.3648 3.28887 9.32243C3.28887 6.28432 5.74733 3.82203 8.79032 3.82203C11.829 3.82203 14.2918 6.28002 14.2918 9.32243C14.2918 12.3605 11.8333 14.8228 8.79032 14.8228Z"
+                    fill="white"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_11_24">
+                    <rect width="25.0048" height="25" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- ===============banner part start==============================-->
+    <section
+      class="text-white bg-no-repeat bg-cover bg-center bg-[url(../images/banner.png)] pt-84.25 pb-26"
+    >
+      <div class="container">
+        <h2 class="font-oswald font-normal text-[27px] tracking-[10%]">
+          LIFE TIME
+        </h2>
+        <h1 class="font-oswald font-semibold text-[60px]">
+          GAMING EXPERIENCE
+          <span class="bg-white w-22.5 inline-block h-1 ml-2.25"></span>
+        </h1>
+        <p class="font-oswald font-normal text-base max-w-130.25 mt-1.25">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae
+          alias voluptas optio. Veritatis recusandae pariatur qui dignissimos
+          dolore similique ad adipisci eum. Quos aliquid fugiat magni illum
+          eius?
+        </p>
+        <button
+          class="flex mt-12 gap-1.5 bg-white text-[#121212] py-3.25 pl-6.25 pr-[20.23px] items-center font-oswald font-normal text-base"
+        >
+          <span class="-mt-1">View More </span>
+          <svg
+            width="13"
+            height="13"
+            viewBox="0 0 13 13"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M6.50815 7.19041L2.07263 12.7137C1.76606 13.0954 1.27032 13.0954 0.96701 12.7137L0.22993 11.7958C-0.0766433 11.4141 -0.0766433 10.7968 0.22993 10.4191L3.37393 6.50406L0.22993 2.58903C-0.0766433 2.20728 -0.0766433 1.58997 0.22993 1.21228L0.963748 0.286317C1.27032 -0.0954389 1.76606 -0.0954389 2.06937 0.286317L6.50489 5.80959C6.81473 6.19135 6.81473 6.80865 6.50815 7.19041V7.19041ZM12.7701 5.80959L8.33455 0.286317C8.02797 -0.0954389 7.53224 -0.0954389 7.22893 0.286317L6.49185 1.20415C6.18527 1.58591 6.18527 2.20322 6.49185 2.58091L9.63585 6.49594L6.49185 10.411C6.18527 10.7927 6.18527 11.41 6.49185 11.7877L7.22893 12.7056C7.5355 13.0873 8.03123 13.0873 8.33455 12.7056L12.7701 7.18229C13.0766 6.80865 13.0766 6.19135 12.7701 5.80959Z"
+              fill="#121212"
+            />
+          </svg>
+        </button>
+        <ul class="flex gap-5 mt-75.25">
+          <li>
+            <a href="#"><i class="fa-brands fa-facebook text-[35px]"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="fa-brands fa-linkedin-in text-[35px]"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="fa-brands fa-twitter text-[35px]"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="fa-brands fa-instagram text-[35px]"></i></a>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <!-- ===============banner part end================================-->
+
+    <!-- ===============about part start===============================-->
+
+    <section class="text-white bg-[#121212]">
+      <div class="container">
+        <h2
+          class="relative mb-16 font-oswald after:content-[''] after:w-30 after:h-0.75 after:absolute after:left-55 after:bottom-3 after:bg-[#FF4655] max-w-129.5 font-semibold text-[38px] tracking-[7%]"
+        >
+          ABOUT THE BIGGEST HANCOK COMMUNITY
+        </h2>
+
+        <div class="flex gap-20.5 mb-75.5">
+          <div
+            class="relative shrink-0 after:content-[''] after:w-40.75 after:h-1.75 after:absolute after:-left-2 after:-top-2 after:bg-[#FF4655] before:content-[''] before:w-1.75 before:h-40.75 before:absolute before:-left-2 before:-top-2 before:bg-[#FF4655]"
+          >
+            <img src="../images/about.png" alt="about" class="block" />
+          </div>
+
+          <div class="mb-77.25">
+            <h2
+              class="mb-1.75 font-oswald font-semibold text-[27px] tracking-[3%]"
+            >
+              MOST POPULAR GAMING PLATFORM.
+            </h2>
+
+            <ul>
+              <li
+                class="flex items-center gap-2.5 mb-2.5 font-barlow text-lg font-normal text-white"
+              >
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 15 15"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5.09466 11.8732L0.219661 6.99815C-0.0732202 6.70527 -0.0732202 6.2304 0.219661 5.93749L1.2803 4.87683C1.57318 4.58392 2.04808 4.58392 2.34096 4.87683L5.62499 8.16083L12.659 1.12683C12.9519 0.833945 13.4268 0.833945 13.7197 1.12683L14.7803 2.18749C15.0732 2.48037 15.0732 2.95524 14.7803 3.24815L6.15533 11.8732C5.86242 12.1661 5.38754 12.1661 5.09466 11.8732V11.8732Z"
+                    fill="#FF4655"
+                  />
+                </svg>
+                <span class="-mt-1"
+                  >World Bigghest Community & Gaming Server</span
+                >
+              </li>
+              <li
+                class="flex items-center gap-2.5 mb-2.5 font-barlow text-lg font-normal text-white"
+              >
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 15 15"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5.09466 11.8732L0.219661 6.99815C-0.0732202 6.70527 -0.0732202 6.2304 0.219661 5.93749L1.2803 4.87683C1.57318 4.58392 2.04808 4.58392 2.34096 4.87683L5.62499 8.16083L12.659 1.12683C12.9519 0.833945 13.4268 0.833945 13.7197 1.12683L14.7803 2.18749C15.0732 2.48037 15.0732 2.95524 14.7803 3.24815L6.15533 11.8732C5.86242 12.1661 5.38754 12.1661 5.09466 11.8732V11.8732Z"
+                    fill="#FF4655"
+                  />
+                </svg>
+                <span class="-mt-1">Friendly Clan & Mates</span>
+              </li>
+              <li
+                class="flex items-center gap-2.5 mb-2.5 font-barlow text-lg font-normal text-white"
+              >
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 15 15"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5.09466 11.8732L0.219661 6.99815C-0.0732202 6.70527 -0.0732202 6.2304 0.219661 5.93749L1.2803 4.87683C1.57318 4.58392 2.04808 4.58392 2.34096 4.87683L5.62499 8.16083L12.659 1.12683C12.9519 0.833945 13.4268 0.833945 13.7197 1.12683L14.7803 2.18749C15.0732 2.48037 15.0732 2.95524 14.7803 3.24815L6.15533 11.8732C5.86242 12.1661 5.38754 12.1661 5.09466 11.8732V11.8732Z"
+                    fill="#FF4655"
+                  />
+                </svg>
+                <span class="-mt-1">We Provide Gaming Accesories</span>
+              </li>
+              <li
+                class="flex items-center gap-2.5 mb-2.5 font-barlow text-lg font-normal text-white"
+              >
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 15 15"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5.09466 11.8732L0.219661 6.99815C-0.0732202 6.70527 -0.0732202 6.2304 0.219661 5.93749L1.2803 4.87683C1.57318 4.58392 2.04808 4.58392 2.34096 4.87683L5.62499 8.16083L12.659 1.12683C12.9519 0.833945 13.4268 0.833945 13.7197 1.12683L14.7803 2.18749C15.0732 2.48037 15.0732 2.95524 14.7803 3.24815L6.15533 11.8732C5.86242 12.1661 5.38754 12.1661 5.09466 11.8732V11.8732Z"
+                    fill="#FF4655"
+                  />
+                </svg>
+                <span class="-mt-1"
+                  >Largest Online Gaming Community & Shop</span
+                >
+              </li>
+              <li
+                class="flex items-center gap-2.5 mb-2.5 font-barlow text-lg font-normal text-white"
+              >
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 15 15"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5.09466 11.8732L0.219661 6.99815C-0.0732202 6.70527 -0.0732202 6.2304 0.219661 5.93749L1.2803 4.87683C1.57318 4.58392 2.04808 4.58392 2.34096 4.87683L5.62499 8.16083L12.659 1.12683C12.9519 0.833945 13.4268 0.833945 13.7197 1.12683L14.7803 2.18749C15.0732 2.48037 15.0732 2.95524 14.7803 3.24815L6.15533 11.8732C5.86242 12.1661 5.38754 12.1661 5.09466 11.8732V11.8732Z"
+                    fill="#FF4655"
+                  />
+                </svg>
+                <span class="-mt-1"
+                  >Hancok reaches more than 150 million monthly users</span
+                >
+              </li>
+              <li
+                class="flex items-center gap-2.5 mb-2.5 font-barlow text-lg font-normal text-white"
+              >
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 15 15"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5.09466 11.8732L0.219661 6.99815C-0.0732202 6.70527 -0.0732202 6.2304 0.219661 5.93749L1.2803 4.87683C1.57318 4.58392 2.04808 4.58392 2.34096 4.87683L5.62499 8.16083L12.659 1.12683C12.9519 0.833945 13.4268 0.833945 13.7197 1.12683L14.7803 2.18749C15.0732 2.48037 15.0732 2.95524 14.7803 3.24815L6.15533 11.8732C5.86242 12.1661 5.38754 12.1661 5.09466 11.8732V11.8732Z"
+                    fill="#FF4655"
+                  />
+                </svg>
+                <span class="-mt-1"
+                  >We are leading global media brand for games</span
+                >
+              </li>
+            </ul>
+            <p
+              class="font-oswald font-normal text-[18px] text-white mt-3.25 mb-7.5"
+            >
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex illo
+              sed odio temporibus magni quia eveniet odit placeat repellat quod
+              ipsum modi necessitatibus, dolorum officia!
+            </p>
+
+            <button
+              class="flex bg-[#212121] items-center font-oswald font-normal text-base text-white mt-3.25 gap-1.75 py-3.25 pl-6 pr-[20.23px]"
+            >
+              View More
+              <svg
+                width="13"
+                height="13"
+                viewBox="0 0 13 13"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M6.50815 7.19041L2.07263 12.7137C1.76606 13.0954 1.27032 13.0954 0.96701 12.7137L0.22993 11.7958C-0.0766433 11.4141 -0.0766433 10.7968 0.22993 10.4191L3.37393 6.50406L0.22993 2.58903C-0.0766433 2.20728 -0.0766433 1.58997 0.22993 1.21228L0.963748 0.286317C1.27032 -0.0954389 1.76606 -0.0954389 2.06937 0.286317L6.50489 5.80959C6.81473 6.19135 6.81473 6.80865 6.50815 7.19041ZM12.7701 5.80959L8.33455 0.286317C8.02797 -0.0954389 7.53224 -0.0954389 7.22893 0.286317L6.49185 1.20415C6.18527 1.58591 6.18527 2.20322 6.49185 2.58091L9.63585 6.49594L6.49185 10.411C6.18527 10.7927 6.18527 11.41 6.49185 11.7877L7.22893 12.7056C7.5355 13.0873 8.03123 13.0873 8.33455 12.7056L12.7701 7.18229C13.0766 6.80865 13.0766 6.19135 12.7701 5.80959Z"
+                  fill="white"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

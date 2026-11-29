@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-bg: #212529; 
+  --color-primary-white: #DDDDDD; 
+  --font-oswald: "Oswald", sans-serif;
+   --font-barlow: "Barlow Condensed", sans-serif;
+  
+}
+
+@utility container{
+    max-width: 1320px;
+    margin: 0 auto;
+
+}
+
+
+.list-item{
+    @apply text-base font-normal text-primary-white font-oswald
+}
