@@ -18,3 +18,8 @@
 .list-item{
     @apply text-base font-normal text-primary-white font-oswald
 }
+
+.item{
+   
+    clip-path: polygon(21% 0, 100% 0%, 85% 100%, 0% 100%);
+}
