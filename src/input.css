@@ -1,25 +1,53 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary-bg: #212529; 
-  --color-primary-white: #DDDDDD; 
+  --color-primary-bg: #121212;
+  --color-primary-white: #DDDDDD;
   --font-oswald: "Oswald", sans-serif;
-   --font-barlow: "Barlow Condensed", sans-serif;
-  
+  --font-barlow: "Barlow Condensed", sans-serif;
 }
 
-@utility container{
-    max-width: 1320px;
-    margin: 0 auto;
+@utility container {
+  max-width: 1320px;
+  margin: 0 auto;
+}
 
+.list-item {
+  @apply text-base font-normal text-primary-white font-oswald;
 }
 
 
-.list-item{
-    @apply text-base font-normal text-primary-white font-oswald
+.title {
+  position: relative;
+}
+.title::before {
+  content: "";
+  position: absolute;
+  left: -8px;
+  top: -8px;
+  width: 7px;
+  height: 163px;
+  background: #FF4655;
+}
+.title::after {
+  content: "";
+  position: absolute;
+  left: -8px;
+  top: -8px;
+  width: 163px;
+  height: 7px;
+  background: #FF4655;
 }
 
-.item{
-   
-    clip-path: polygon(21% 0, 100% 0%, 85% 100%, 0% 100%);
+
+.item {
+  clip-path: polygon(21% 0, 100% 0%, 85% 100%, 0% 100%);
+}
+
+
+.shape {
+  width: 332px;
+  height: 100%;
+  background: #121212;
+  clip-path: polygon(13% 0, 87% 0, 100% 100%, 0% 100%);
 }
